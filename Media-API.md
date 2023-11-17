@@ -1,4 +1,6 @@
-The media API is in its infancy, and so far is constantly having breaking changes.
+The media API is in its infancy, so expect it to be VERY messy (at the very least, video playback works).
+> [!NOTE]
+> The media API is being re-written, and will have many breaking changes.
 
 Currently, the API has the ability to:
 - [x] fetch images from the internet AND local files.
